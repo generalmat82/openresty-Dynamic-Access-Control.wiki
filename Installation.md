@@ -1,0 +1,15 @@
+This Installation guide is written assuming a new ubuntu server 24.04 instance.
+# 1.0 - Installing OpenResty:
+## 1.1 - Adding GPG public keys
+    sudo apt-get -y install --no-install-recommends wget gnupg ca-certificates lsb-release
+    wget -O - https://openresty.org/package/pubkey.gpg | sudo gpg --dearmor -o /usr/share/keyrings/openresty.gpg
+## 1.2 - Add APT repository
+    echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/openresty.gpg] http://openresty.org/package/ubuntu $(lsb_release -sc) main" | sudo tee /etc/apt/sources.list.d/openresty.list > /dev/null
+## 1.3 - Install package
+    sudo apt-get update
+    sudo apt-get -y install openresty
+
+
+# 2.0 - Clone the repo:
+download the repo under `/usr/local/lua`
+    git clone https://github.com/generalmat82/openresty-Dynamic-Access-Control.git
