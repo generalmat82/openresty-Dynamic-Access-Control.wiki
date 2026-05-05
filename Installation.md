@@ -12,6 +12,8 @@ This Installation guide is written assuming a new ubuntu server 24.04 instance.
 # 2.0 - Download requirements
 
     opm get anjia0532/lua-resty-maxminddb
+    apt install libmaxminddb0 libmaxminddb-dev
+
     
 # 3.0 - Download GeoIP databases along with auto update
 follow the instructions found here: [https://dev.maxmind.com/geoip/updating-databases/](https://dev.maxmind.com/geoip/updating-databases/)
