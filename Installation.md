@@ -12,4 +12,13 @@ This Installation guide is written assuming a new ubuntu server 24.04 instance.
 
 # 2.0 - Clone the repo:
 download the repo under `/usr/local/lua`
+
     git clone https://github.com/generalmat82/openresty-Dynamic-Access-Control.git
+
+# 3.0 - copy configuration
+under the same directory:
+
+    rm /etc/openresty/nginx.conf
+    ln openresty-Dynamic-Access-Control/nginx.conf /etc/openresty/nginx.conf
+# 4.0 - Modify secrets as wished
+using your preferred text editor, modify the `secrets.lua` file. Modifying the values as wanted.
