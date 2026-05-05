@@ -16,6 +16,14 @@ This Installation guide is written assuming a new ubuntu server 24.04 instance.
 # 3.0 - Download GeoIP databases along with auto update
 follow the instructions found here: [https://dev.maxmind.com/geoip/updating-databases/](https://dev.maxmind.com/geoip/updating-databases/)
 
+    wget https://github.com/maxmind/geoipupdate/releases/download/v7.1.1/geoipupdate_7.1.1_linux_amd64.deb
+    sudo dpkg -i geoipupdate_7.1.1_linux_amd64.deb
+    geoipupdate
+    sudo nano /etc/GeoIP.conf
+    geoipupdate
+    sudo geoipupdate
+    sudo crontab -e
+
 # 4.0 - Clone the repo:
 download the repo under `/usr/local/lua`
 
