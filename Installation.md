@@ -37,4 +37,13 @@ under the same directory:
     rm /etc/openresty/nginx.conf
     ln openresty-Dynamic-Access-Control/nginx.conf /etc/openresty/nginx.conf
 # 6.0 - Modify secrets as wished
+First you must make the example the correct name `cp secrets.lua.example secrets.lua`
 using your preferred text editor, modify the `secrets.lua` file. Modifying the values as wanted.
+
+# 7.0 - Configure Redis
+There is one specific line required for the redis configuration:
+
+    user <username> on +@read +@write #<hashed_password> +@keyspace +@connection ~*
+
+The entry must be entered in the redis.conf of the ACL file if activated.
+for the password, ensure it is has via sha256 and is in hex digits.
