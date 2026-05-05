@@ -13,16 +13,18 @@ This Installation guide is written assuming a new ubuntu server 24.04 instance.
 
     opm get anjia0532/lua-resty-maxminddb
     
+# 3.0 - Download GeoIP databases along with auto update
+follow the instructions found here: [https://dev.maxmind.com/geoip/updating-databases/](https://dev.maxmind.com/geoip/updating-databases/)
 
-# 3.0 - Clone the repo:
+# 4.0 - Clone the repo:
 download the repo under `/usr/local/lua`
 
     git clone https://github.com/generalmat82/openresty-Dynamic-Access-Control.git
 
-# 4.0 - copy configuration
+# 5.0 - copy configuration
 under the same directory:
 
     rm /etc/openresty/nginx.conf
     ln openresty-Dynamic-Access-Control/nginx.conf /etc/openresty/nginx.conf
-# 5.0 - Modify secrets as wished
+# 6.0 - Modify secrets as wished
 using your preferred text editor, modify the `secrets.lua` file. Modifying the values as wanted.
