@@ -14,6 +14,7 @@ This Installation guide is written assuming a new ubuntu server 24.04 instance.
     opm get anjia0532/lua-resty-maxminddb
     apt install libmaxminddb0 libmaxminddb-dev redis
     opm get xiangnanscu/lua-resty-ipmatcher
+    opm get knyar/nginx-lua-prometheus
 
 
 # 3.0 - Download GeoIP databases along with auto update
