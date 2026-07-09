@@ -1,0 +1,1 @@
+This is to maintain a good naming convention across the project.
